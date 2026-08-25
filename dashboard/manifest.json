@@ -1,0 +1,9 @@
+{
+  "name": "mission-control",
+  "label": "Mission Control",
+  "description": "Provider-neutral Issues and Inbox API for Hermes Desktop.",
+  "icon": "Compass",
+  "version": "0.2.0",
+  "tab": { "hidden": true },
+  "api": "api/__init__.py"
+}

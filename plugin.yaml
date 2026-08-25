@@ -1,0 +1,11 @@
+manifest_version: 2
+name: mission-control
+label: Mission Control
+version: 0.2.0
+description: "A provider-neutral Issues and Inbox pane for Hermes Desktop."
+author: Mission Control contributors
+license: MIT
+kind: standalone
+provides_tools: []
+provides_hooks: []
+platforms: [macos, linux, windows]
